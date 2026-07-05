@@ -1,7 +1,7 @@
 import { createContext, useContext, useReducer, type ReactNode } from "react"
 
-type Timer =  {
-    name: String;
+export type Timer =  {
+    name: string;
     duration: number;
 }
 
